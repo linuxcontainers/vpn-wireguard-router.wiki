@@ -13,7 +13,6 @@ Here’s what you’ll need to get started on this project.
 
 A working copy of Proxmox and a RockyLinux CT.
 
-![[Screenshot 2024-12-01 at 14.00.34.png]]
 I prefer using Rocky Linux because it’s lightweight and free of unnecessary extras. Since this setup will be headless, there’s no need for anything elaborate, as adding unnecessary features could compromise the security of your configuration.
 
 ### Using Wireguard 

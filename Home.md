@@ -182,7 +182,6 @@ sudo systemctl start wg-quick@wg0
 To test the setup, reboot your system and configure your host operating system to use the IP address of your Rocky Linux system as its router. Once configured, visit a website that displays your public IP address. If everything is working correctly, the IP address shown should be that of your VPN service provider, not your local network.
 
 An easy way to check this is by visiting **showmyip.com** or searching “What is my IP address” online. The displayed IP address should match your VPN service provider’s IP, confirming that the VPN router is functioning properly.
-.![[Screenshot 2024-12-01 at 14.16.02.png]]
 
 
 ## VPN Down 

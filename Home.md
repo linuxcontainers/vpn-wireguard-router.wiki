@@ -30,22 +30,23 @@ Designed for both personal and enterprise use, WireGuard is ideal for securely c
 The first step is to install some essential packages on your system. These packages will provide the necessary tools and dependencies that our scripts will use to set up your VPN router.
 
 ```
-> dnf update
-> dnf upgrade
-> dnf install openssh-server
-> systemctl enable sshd
-> systemctl start sshd
-> dnf -y install iptables wireguard-tools bind-utils mtr systemd-resolved
-> systemctl enable --now systemd-resolved
-> reboot
+dnf update
+dnf upgrade
+dnf install openssh-server
+systemctl enable sshd
+systemctl start sshd
+dnf -y install iptables wireguard-tools bind-utils mtr systemd-resolved
+systemctl enable --now systemd-resolved
+reboot
 ```
 
 In the command above, we install WireGuard, SSH, and iptables. Since some versions may not include iptables by default, ensure it is installed. Additionally, reboot the system if the installation updates the kernel or adds a kernel module to ensure all changes are applied correctly.
 
 #### Wireguard Config File 
 
+/etc/wireguard/wg0.conf
+
 ```
-> /etc/wireguard/wg0.conf
 [Interface]
 # Bouncing = 11
 # NetShield = 0
@@ -76,9 +77,9 @@ PersistentKeepalive = 25
 
 Once you download you should be presented with the following code that allows you to do this:
 
-```
 wg_rules_up.sh
 
+```
 #!/bin/bash
 
 if [ "$#" -ne 1 ]; then
@@ -188,9 +189,9 @@ An easy way to check this is by visiting **showmyip.com** or searching “What i
 
 The script automatically takes care of you having a kill switch if the connection to your VPN drops. This is accounted by the following the destination.
 
-```
 wg_rules_down.sh
 
+```
 echo "Flushing iptables rules"
 iptables -F
 iptables -t nat -F

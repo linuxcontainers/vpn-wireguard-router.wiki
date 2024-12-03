@@ -3,7 +3,7 @@
 
 How to Setup a VPN Router With Wireguard
 
-This article creates a VPN Router using Wireguard, this example will use RHEL or its clones (RockyLinux / AlmaLinux) as a Linux Container (CT)..
+This article creates a VPN Router using Wireguard, this example will use RHEL or its clones (RockyLinux / AlmaLinux) but AlpineLinux works just as well as a Linux Container (CT)..
 
 All source code associated with this article can be found in my GitHub [here](https://github.com/linuxcontainers/vpn-wireguard-router).
 

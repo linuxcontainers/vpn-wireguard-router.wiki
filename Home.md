@@ -11,7 +11,7 @@ All source code associated with this article can be found in my GitHub [here](ht
 
 Here’s what you’ll need to get started on this project.
 
-A working copy of Proxmox and a RockyLinux CT.
+A working copy of Proxmox and a RockyLinux CT Template.
 
 I prefer using Rocky Linux because it’s lightweight and free of unnecessary extras. Since this setup will be headless, there’s no need for anything elaborate, as adding unnecessary features could compromise the security of your configuration.
 
